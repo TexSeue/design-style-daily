@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>网站访问统计面板 Website Traffic Analytics | Form &amp; Style 设计档案馆</title>
+  <meta name="description" content="Form & Style 设计档案馆网站的实时访问统计面板，展示累计访问量、今日访问量与各页面访问数据。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://texseue.github.io/design-style-daily/analytics.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top-rule"></div>
+<nav>
+  <a class="brand" href="index.html"><span class="trio"><span class="t-c"></span><span class="t-s"></span><span class="t-t"></span></span> FORM &amp; STYLE 设计档案馆</a>
+  <div class="nav-links">
+    <a href="index.html">返回首页</a>
+    <a href="bauhaus.html">包豪斯</a>
+    <a href="swiss.html">瑞士国际主义</a>
+    <a href="memphis.html">孟菲斯</a>
+  </div>
+</nav>
+<main>
+  <section class="wrap">
+    <div class="sec-head"><h2>网站访问数据看板</h2><span>Powered by Hits.sh Live Counter · 实时更新</span></div>
+    <p style="font-size:18px;margin-bottom:24px;">以下数据来自第三方独立计数服务 Hits.sh 的公开接口（仅统计页面浏览量，不收集 Cookie 或个人隐私信息），每次刷新页面时从云端实时读取最新数值。</p>
+    <div class="grid-3" style="margin-bottom:36px;">
+      <div class="info-box" style="border:4px solid #141414;background:#fff;padding:24px;">
+        <h3 style="color:#D62828;">全站累计浏览量（PV）</h3>
+        <img src="https://hits.sh/texseue.github.io/design-style-daily.svg?style=for-the-badge&label=TOTAL%20PV&labelColor=141414&color=D62828" alt="全站累计PV" style="height:44px;margin:18px 0;" />
+        <p style="font-size:15px;">统计自 2026-12-31 网站上线起的全部页面访问请求。</p>
+      </div>
+      <div class="info-box" style="border:4px solid #141414;background:#fff;padding:24px;">
+        <h3 style="color:#1B4F9C;">今日浏览量（Today）</h3>
+        <img src="https://hits.sh/texseue.github.io/design-style-daily.svg?style=for-the-badge&view=today-total&label=TODAY&labelColor=141414&color=1B4F9C" alt="今日PV" style="height:44px;margin:18px 0;" />
+        <p style="font-size:15px;">当日累计访问次数，反映 Campaign 发布后的实时引流效果。</p>
+      </div>
+      <div class="info-box" style="border:4px solid #141414;background:#141414;color:#fff;padding:24px;">
+        <h3 style="color:#F2B705;">完整趋势图表面板</h3>
+        <p style="color:#fff;margin:14px 0;">查看每日访问曲线、月度趋势与历史热力图。</p>
+        <a class="btn" href="https://hits.sh/texseue.github.io/design-style-daily/" target="_blank" rel="noopener" style="background:#F2B705;">打开 Hits.sh 官方趋势后台 →</a>
+      </div>
+    </div>
+    <h2 style="margin-bottom:16px;">分页面访问统计（Page-level Views）</h2>
+    <div class="info-box" style="background:#fff;">
+      <ul class="clean">
+        <li style="display:flex;justify-content:space-between;align-items:center;"><span><strong>首页</strong> index.html</span><img src="https://hits.sh/texseue.github.io/design-style-daily/index.html.svg?style=flat-square&label=Views&labelColor=141414&color=F2B705" alt="首页访问量" style="height:26px;" /></li>
+        <li style="display:flex;justify-content:space-between;align-items:center;"><span><strong>包豪斯详情页</strong> bauhaus.html</span><img src="https://hits.sh/texseue.github.io/design-style-daily/bauhaus.html.svg?style=flat-square&label=Views&labelColor=141414&color=D62828" alt="包豪斯页访问量" style="height:26px;" /></li>
+        <li style="display:flex;justify-content:space-between;align-items:center;"><span><strong>瑞士国际主义详情页</strong> swiss.html</span><img src="https://hits.sh/texseue.github.io/design-style-daily/swiss.html.svg?style=flat-square&label=Views&labelColor=141414&color=F93822" alt="瑞士页访问量" style="height:26px;" /></li>
+        <li style="display:flex;justify-content:space-between;align-items:center;"><span><strong>孟菲斯详情页</strong> memphis.html</span><img src="https://hits.sh/texseue.github.io/design-style-daily/memphis.html.svg?style=flat-square&label=Views&labelColor=141414&color=00A8E8" alt="孟菲斯页访问量" style="height:26px;" /></li>
+      </ul>
+    </div>
+  </section>
+</main>
+</body>
+</html>
